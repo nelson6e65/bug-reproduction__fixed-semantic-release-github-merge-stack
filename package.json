@@ -1,0 +1,13 @@
+{
+  "name": "bug-reproduction-fixed-semantic-release-github-merge-stack",
+  "version": "0.0.0-development",
+  "private": true,
+  "description": "Reproduction: @semantic-release/github comments only on the bottom pull request of a merged stack",
+  "scripts": {
+    "release": "semantic-release"
+  },
+  "devDependencies": {
+    "@semantic-release/github": "12.0.11",
+    "semantic-release": "25.0.9"
+  }
+}

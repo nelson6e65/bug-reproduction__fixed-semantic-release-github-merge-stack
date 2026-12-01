@@ -1,0 +1,1 @@
+# Squash stack: first change

@@ -7,7 +7,10 @@
     "release": "semantic-release"
   },
   "devDependencies": {
-    "@semantic-release/github": "12.0.11",
+    "@semantic-release/github": "github:nelson6e65/github#49c86ef1b81ca1bfc503e03e0d425b5d33681361",
     "semantic-release": "25.0.9"
+  },
+  "overrides": {
+    "@semantic-release/github": "$@semantic-release/github"
   }
 }
